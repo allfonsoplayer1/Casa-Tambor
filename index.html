@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Tambor | Restaurante Español Casero</title>
+    <meta name="description" content="Casa Tambor, auténtica comida casera española con un toque de hogar y de nuestro golden retriever, Tambor.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/casa_tambor_logo.png" alt="Logo de Casa Tambor" id="nav-logo" class="logo-img">
+                <span class="logo-text">Casa Tambor</span>
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#historia">Nuestra Historia</a></li>
+                    <li><a href="#menu">Menú Casero</a></li>
+                    <li><a href="#reservas" class="btn-primary-small">Reservar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=1920&h=1080&fit=crop" alt="Paella en Casa Tambor" id="hero-img">
+                <div class="overlay"></div>
+            </div>
+            <div class="hero-content">
+                <span class="badge">Bienvenido a casa</span>
+                <h1>Sabores de España, <br><em>hechos con amor</em></h1>
+                <p>Descubre el auténtico sabor de la comida casera española en un ambiente cálido y familiar. El rincón favorito de Tambor.</p>
+                <div class="hero-actions">
+                    <a href="#reservas" class="btn-primary">Reserva tu mesa</a>
+                    <a href="#menu" class="btn-secondary">Ver el menú</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="historia" class="story-section">
+            <div class="container dual-col">
+                <div class="story-text">
+                    <h2>La historia de Casa Tambor</h2>
+                    <p>Todo comenzó con nuestra pasión por los guisos de la abuela, las tortillas recién hechas y el inconfundible aroma del azafrán en una paella de domingo.</p>
+                    <p>Pero Casa Tambor no estaría completa sin nuestro anfitrión especial: <strong>Tambor</strong>, un Golden Retriever encantador que da nombre a nuestro hogar y que nos inspiró a crear un restaurante amigable, cálido y lleno de alegría.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Casero</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>Pet</h3>
+                            <p>Friendly</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-image">
+                    <div class="image-wrapper glass">
+                        <img src="https://images.unsplash.com/photo-1524388433364-508006bdf2df?w=800&fit=crop" alt="Tambor el golden retriever" loading="lazy">
+                        <div class="image-caption">Nuestro querido Tambor</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="container text-center">
+                <h2>Especialidades de la Casa</h2>
+                <p class="subtitle">Recetas que pasan de generación en generación</p>
+                
+                <div class="menu-grid">
+                    <div class="menu-card glass">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=600&fit=crop" alt="Paella Mixta" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3>Paella Mixta</h3>
+                            <p>Arroz bomba de la Albufera, mariscos frescos, pollo de corral y auténtico azafrán.</p>
+                            <span class="price">22€</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-card glass">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1628282307844-0ad708bb8746?w=600&fit=crop" alt="Tortilla Española" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3>Tortilla de Patatas</h3>
+                            <p>Nuestra famosa tortilla casera con cebolla caramelizada, receta tradicional de la abuela.</p>
+                            <span class="price">12€</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-card glass">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?w=600&fit=crop" alt="Croquetas" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3>Croquetas de Jamón ibérico</h3>
+                            <p>Bechamel cremosa, crujientes por fuera con abundante jamón ibérico de bellota.</p>
+                            <span class="price">14€</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-cta">
+                    <button class="btn-outline">Ver Menú Completo</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservas" class="reservation-section">
+            <div class="container">
+                <div class="reservation-card glass">
+                    <div class="reservation-info">
+                        <h2>Ven a visitarnos</h2>
+                        <p>Reserva tu mesa y disfruta de una experiencia inolvidable. ¡Los perritos educados siempre son bienvenidos!</p>
+                        <ul class="contact-list">
+                            <li><strong>Dirección:</strong> Calle Mayor 12, Madrid</li>
+                            <li><strong>Horario:</strong> Mar - Dom, 13:00 - 23:30</li>
+                            <li><strong>Teléfono:</strong> +34 912 345 678</li>
+                        </ul>
+                    </div>
+                    <form id="reservation-form" class="reservation-form">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Fecha</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Personas</label>
+                                <select id="guests" required>
+                                    <option value="1">1 persona</option>
+                                    <option value="2" selected>2 personas</option>
+                                    <option value="3">3 personas</option>
+                                    <option value="4">4 personas</option>
+                                    <option value="5">5+ personas</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary w-100">Confirmar Reserva</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="brand">
+                <span class="logo-text">Casa Tambor</span>
+                <p>El hogar de la buena comida española y de nuestro querido Golden, Tambor.</p>
+            </div>
+            <div class="links">
+                <h4>Enlaces</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#historia">Nuestra Historia</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#reservas">Reservas</a></li>
+                </ul>
+            </div>
+            <div class="socials">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> Casa Tambor. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
